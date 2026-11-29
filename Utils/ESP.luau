@@ -284,8 +284,8 @@ function playerObject:Update()
 		end
 
 		for property, value in config do
-			if property == "Enabled" then
-				continue
+			if property == "Enabled" or property == "HealthyColor" or property == "DyingColor" then
+					continue
 			end
 
 			if property == "Transparency" then
