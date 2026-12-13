@@ -1,0 +1,242 @@
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+<Meta name="ExplicitAutoJoints">true</Meta>
+<External>null</External>
+<External>nil</External>
+<Item class="Model" referent="RBX1">
+<Properties>
+<string name="Name">Rock</string>
+<Ref name="PrimaryPart">RBX2</Ref>
+</Properties>
+<Item class="Script" referent="RBX3">
+<Properties>
+<string name="Name">SuperSigmaRainbowScriptPie</string>
+<ProtectedString name="Source">-- Script failed to decompile or ignored</ProtectedString>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX2">
+<Properties>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-552.053039550781</X>
+<Y>-3.913582801819</Y>
+<Z>936.436645507812</Z>
+<R00>-0.985171794891</R00>
+<R01>0.171191498637</R01>
+<R02>-0.011386632919</R02>
+<R10>0.026397645473</R10>
+<R11>0.216820999980</R11>
+<R12>0.975854337215</R12>
+<R20>0.169526815414</R20>
+<R21>0.961083829403</R21>
+<R22>-0.218125045300</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<bool name="CanQuery">false</bool>
+<string name="CollisionGroup">Players</string>
+<int name="CollisionGroupId">9</int>
+<PhysicalProperties name="CustomPhysicalProperties">
+<CustomPhysics>true</CustomPhysics>
+<Density>0.009999999776</Density>
+<Friction>0.000000000000</Friction>
+<Elasticity>0.000000000000</Elasticity>
+<FrictionWeight>0.000000000000</FrictionWeight>
+<ElasticityWeight>0.000000000000</ElasticityWeight>
+</PhysicalProperties>
+<bool name="EnableFluidForces">false</bool>
+<bool name="Massless">true</bool>
+<string name="Name">Handle</string>
+<Vector3 name="Size">
+<X>0.399999916553</X>
+<Y>0.400000125170</Y>
+<Z>0.400000005960</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+<float name="Transparency">1.000000000000</float>
+</Properties>
+<Item class="Weld" referent="RBX4">
+<Properties>
+<CoordinateFrame name="C1">
+<X>-0.000538825989</X>
+<Y>0.117218017578</Y>
+<Z>0.027888298035</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Ref name="Part0">RBX2</Ref>
+<Ref name="Part1">RBX5</Ref>
+</Properties>
+</Item>
+<Item class="Weld" referent="RBX6">
+<Properties>
+<CoordinateFrame name="C1">
+<X>-0.000853538513</X>
+<Y>0.117118835449</Y>
+<Z>-0.703899383545</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Ref name="Part0">RBX2</Ref>
+<Ref name="Part1">RBX7</Ref>
+</Properties>
+</Item>
+</Item>
+<Item class="MeshPart" referent="RBX5">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-552.055969238281</X>
+<Y>-4.034031391144</Y>
+<Z>936.435302734375</Z>
+<R00>0.985171794891</R00>
+<R01>-0.011386632919</R01>
+<R02>0.171191498637</R02>
+<R10>-0.026397645473</R10>
+<R11>0.975854337215</R11>
+<R12>0.216820999980</R12>
+<R20>-0.169526815414</R20>
+<R21>-0.218125045300</R21>
+<R22>0.961083829403</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<bool name="CanQuery">false</bool>
+<string name="CollisionGroup">Players</string>
+<int name="CollisionGroupId">9</int>
+<Color3 name="Color">
+<R>0.325490206480</R>
+<G>0.313725501299</G>
+<B>0.286274522543</B>
+</Color3>
+<Vector3 name="InitialSize">
+<X>0.103202000260</X>
+<Y>0.565562009811</Y>
+<Z>1.254400014877</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<token name="Material">800</token>
+<Content name="MeshId"><url>rbxassetid://123458634350318</url></Content>
+<string name="Name">Part</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<CoordinateFrame name="PivotOffset">
+<X>0.000000000000</X>
+<Y>-0.000000574095</Y>
+<Z>0.714468002319</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<Vector3 name="Size">
+<X>0.059828884900</X>
+<Y>0.325213611126</Y>
+<Z>0.721314311028</Z>
+</Vector3>
+</Properties>
+</Item>
+<Item class="MeshPart" referent="RBX7">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-551.930358886719</X>
+<Y>-3.875276088715</Y>
+<Z>937.138549804688</Z>
+<R00>0.985171794891</R00>
+<R01>-0.011386632919</R01>
+<R02>0.171191498637</R02>
+<R10>-0.026397645473</R10>
+<R11>0.975854337215</R11>
+<R12>0.216820999980</R12>
+<R20>-0.169526815414</R20>
+<R21>-0.218125045300</R21>
+<R22>0.961083829403</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<bool name="CanQuery">false</bool>
+<string name="CollisionGroup">Players</string>
+<int name="CollisionGroupId">9</int>
+<Color3 name="Color">
+<R>0.196078434587</R>
+<G>1.000000000000</G>
+<B>0.000000000000</B>
+</Color3>
+<Vector3 name="InitialSize">
+<X>0.101722002029</X>
+<Y>0.850301980972</Y>
+<Z>4.645298004150</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<token name="Material">288</token>
+<Content name="MeshId"><url>rbxassetid://98814862462091</url></Content>
+<string name="Name">glow</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<CoordinateFrame name="PivotOffset">
+<X>0.000000000000</X>
+<Y>-0.000000574095</Y>
+<Z>-0.017261771485</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<Vector3 name="Size">
+<X>0.058492932469</X>
+<Y>0.488946884871</Y>
+<Z>2.671173334122</Z>
+</Vector3>
+</Properties>
+<Item class="PointLight" referent="RBX8">
+<Properties>
+<float name="Brightness">10.000000000000</float>
+<float name="Range">3.000000000000</float>
+</Properties>
+</Item>
+</Item>
+<Item class="Weld" referent="RBX9">
+<Properties>
+<CoordinateFrame name="C0">
+<X>0.000000000000</X>
+<Y>0.000000000000</Y>
+<Z>0.000000000000</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">ToolWeld</string>
+<Ref name="Part0">RBX10</Ref>
+<Ref name="Part1">RBX2</Ref>
+</Properties>
+</Item>
+</Item>
+<SharedStrings>
+<SharedString md5="RjhBNUU3RDhGNTY0OTg2Rg==">Q1NHUEhTAAAAAEJMT0NL</SharedString>
+</SharedStrings>
+</roblox>

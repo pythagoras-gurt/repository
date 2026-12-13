@@ -1,0 +1,159 @@
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+<Meta name="ExplicitAutoJoints">true</Meta>
+<External>null</External>
+<External>nil</External>
+<Item class="Model" referent="RBX1">
+<Properties>
+<string name="Name">Rock</string>
+<Ref name="PrimaryPart">RBX2</Ref>
+</Properties>
+<Item class="Part" referent="RBX2">
+<Properties>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-528.824035644531</X>
+<Y>-3.925760030746</Y>
+<Z>973.188903808594</Z>
+<R00>0.663746774197</R00>
+<R01>-0.728137552738</R01>
+<R02>0.171043932438</R02>
+<R10>0.025000261143</R10>
+<R11>0.250151216984</R11>
+<R12>0.967883944511</R12>
+<R20>-0.747539460659</R20>
+<R21>-0.638153731823</R21>
+<R22>0.184240698814</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<bool name="CanQuery">false</bool>
+<string name="CollisionGroup">Players</string>
+<int name="CollisionGroupId">9</int>
+<PhysicalProperties name="CustomPhysicalProperties">
+<CustomPhysics>true</CustomPhysics>
+<Density>0.009999999776</Density>
+<Friction>0.000000000000</Friction>
+<Elasticity>0.000000000000</Elasticity>
+<FrictionWeight>0.000000000000</FrictionWeight>
+<ElasticityWeight>0.000000000000</ElasticityWeight>
+</PhysicalProperties>
+<bool name="EnableFluidForces">false</bool>
+<bool name="Massless">true</bool>
+<string name="Name">Handle</string>
+<Vector3 name="Size">
+<X>0.480403065681</X>
+<Y>0.480403333902</Y>
+<Z>0.480403184891</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+<float name="Transparency">1.000000000000</float>
+</Properties>
+<Item class="ManualWeld" referent="RBX3">
+<Properties>
+<CoordinateFrame name="C0">
+<X>0.000000000000</X>
+<Y>0.000000000000</Y>
+<Z>0.000000000000</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>-1.000000000000</R22>
+</CoordinateFrame>
+<CoordinateFrame name="C1">
+<X>-0.009868515655</X>
+<Y>-0.743443548679</Y>
+<Z>0.005815375131</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Weld</string>
+<Ref name="Part0">RBX2</Ref>
+<Ref name="Part1">RBX4</Ref>
+</Properties>
+</Item>
+</Item>
+<Item class="Part" referent="RBX4">
+<Properties>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-529.370910644531</X>
+<Y>-3.734404802322</Y>
+<Z>972.722900390625</Z>
+<R00>-0.663746774197</R00>
+<R01>-0.728137552738</R01>
+<R02>-0.171043932438</R02>
+<R10>-0.025000261143</R10>
+<R11>0.250151216984</R11>
+<R12>-0.967883944511</R12>
+<R20>0.747539460659</R20>
+<R21>-0.638153731823</R21>
+<R22>-0.184240698814</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<bool name="CanQuery">false</bool>
+<string name="CollisionGroup">Players</string>
+<int name="CollisionGroupId">9</int>
+<Color3 name="Color">
+<R>0.325490206480</R>
+<G>0.313725501299</G>
+<B>0.286274522543</B>
+</Color3>
+<bool name="EnableFluidForces">false</bool>
+<bool name="Massless">true</bool>
+<token name="Material">800</token>
+<Vector3 name="Size">
+<X>0.784852564335</X>
+<Y>4.081233978271</Y>
+<Z>0.784852564335</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+<Item class="SpecialMesh" referent="RBX5">
+<Properties>
+<Content name="MeshId"><url>http://www.roblox.com/asset/?id=10604848</url></Content>
+<token name="MeshType">5</token>
+<Vector3 name="Scale">
+<X>0.392426341772</X>
+<Y>0.392426282167</Y>
+<Z>0.392426341772</Z>
+</Vector3>
+<Content name="TextureId"><url>http://www.roblox.com/asset/?id=10605252</url></Content>
+</Properties>
+</Item>
+</Item>
+<Item class="Weld" referent="RBX6">
+<Properties>
+<CoordinateFrame name="C0">
+<X>0.000000000000</X>
+<Y>0.000000000000</Y>
+<Z>0.000000000000</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">ToolWeld</string>
+<Ref name="Part0">RBX7</Ref>
+<Ref name="Part1">RBX2</Ref>
+</Properties>
+</Item>
+</Item>
+<SharedStrings>
+</SharedStrings>
+</roblox>
