@@ -6,25 +6,16 @@
 	},
 	"latestVersion": "1.0.0",
 	"changelog": [
-	        {
-	                "version": "1.0.0",
-	                "changes": [
-	                        "Official Launch",
-	                        "Kill Aura: players, critters and resources, with multi-target, 360 targeting and auto equip",
-	                        "Crop Autofarm: auto plant, auto harvest and auto move between plots",
-	                        "Path system: build, save and replay routes that mine and loot chests along the way",
-	                        "Auto Fish: casts, waits for the bite and reels in, with optional bait",
-	                        "Auto Pickup with range, modes and item filters",
-	                        "Autoheal with burst healing, plus Auto Eat",
-	                        "Staff Detection: flags staff, admin items, fake names and impossible levels, and can leave for you",
-	                        "Full ESP: boxes, corners, names, distance and health bars",
-	                        "Skin Changer, including the tribe-coloured Marble Karambit",
-	                        "Streamer Mode: hide names, stats and inventory, even in the inspect menu",
-	                        "Movement: walk speed, jump power, mountain climber and water walker",
-	                        "Placement tool with live preview",
-	                        "Home tab with announcements, changelog and community links"
-	                ]
-	        }
+		{
+			"version": "1.0.0",
+			"changes": [
+				"Official launch",
+				"Kill Aura for players, critters and resources",
+				"Crop autofarm and path replays",
+				"Auto Fish, Auto Pickup, Autoheal and Auto Eat",
+				"Staff detection, ESP, skin changer and streamer mode"
+			]
+		}
 	],
 	"links": {
 		"discord": "https://discord.gg/phk2QR4hx",
