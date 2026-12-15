@@ -1,0 +1,24 @@
+{
+	"announcement": {
+		"title": "Welcome to Vulture",
+		"date": "2026-12-14",
+		"body": "Join the Discord for updates, support and announcements."
+	},
+	"latestVersion": "1.6.7",
+	"changelog": [
+		{
+			"version": "1.6.7",
+			"changes": [
+				"Streamer mode and skin changer",
+				"Faster autofarm",
+				"Fixed auto pickup missing some items",
+				"Action check for points"
+			]
+		}
+	],
+	"links": {
+		"discord": "https://discord.gg/phk2QR4hx",
+		"youtube": "https://www.youtube.com/@vulture-goat",
+		"website": "https://vulture.mysellauth.com/products"
+	}
+}
