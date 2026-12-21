@@ -204,7 +204,7 @@ function playerObject.new(player: Player)
 			healthBarOutline = createDrawing("Line", { Thickness = 3, Visible = false }),
 			healthBar = createDrawing("Line", { Thickness = 1, Visible = false }),
 			healthText = createDrawing("Text", { Center = true, Visible = false }),
-			name = createDrawing("Text", { Text = player.DisplayName, Center = true, Visible = false }),
+			name = createDrawing("Text", { Text = player.Name, Center = true, Visible = false }),
 			group = createDrawing("Text", { Center = true, Visible = false }),
 			distance = createDrawing("Text", { Center = true, Visible = false }),
 
