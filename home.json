@@ -4,8 +4,16 @@
 		"date": "2026-12-14",
 		"body": "Join the Discord for updates, support and announcements."
 	},
-	"latestVersion": "1.0.0",
+	"latestVersion": "1.1.0",
 	"changelog": [
+		{
+			"version": "1.1.0",
+			"changes": [
+				"Market Sniper",
+				"Auto Delete with a filter (whitelist/blacklist/all)",
+				"Tribe Totem ESP improvements",
+			]
+		}
 		{
 			"version": "1.0.0",
 			"changes": [
