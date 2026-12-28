@@ -13,7 +13,7 @@
 				"Auto Delete with a filter (whitelist/blacklist/all)",
 				"Tribe Totem ESP improvements",
 			]
-		}
+		},
 		{
 			"version": "1.0.0",
 			"changes": [
@@ -23,7 +23,7 @@
 				"Auto Fish, Auto Pickup, Autoheal and Auto Eat",
 				"Staff detection, ESP, skin changer and streamer mode"
 			]
-		}
+		},
 	],
 	"links": {
 		"discord": "https://discord.gg/phk2QR4hx",
